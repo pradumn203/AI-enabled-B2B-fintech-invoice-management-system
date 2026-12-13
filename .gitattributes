@@ -1,0 +1,24 @@
+# LF line ends for every text file, whatever the checkout platform does. Scripts, unit files
+# and compose files run on the Linux VM, and Docker bind-mounts some of them straight from a
+# checkout, so a CRLF copy breaks them.
+* text=auto eol=lf
+
+# Never treated as text.
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.pdf binary
+*.xlsx binary
+*.xls binary
+*.docx binary
+*.zip binary
+*.m4a binary
+*.mp3 binary
+*.wav binary
+*.webm binary
+*.woff binary
+*.woff2 binary
+*.jar binary
+*.sav binary

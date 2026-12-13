@@ -40,7 +40,7 @@ Make sure that you have JAVA 8 JDK installed and enviornment paths configured ac
 8- Run the project by right clicking on the project name---> Run As------> Run on server.
 
 ### Frontend Setup: <br>
-Make sure you have nodejs installed on your system. Visual Studio Code IDE is preferred.<br>
+Make sure you have nodejs (version 22.12 or newer) installed on your system. Visual Studio Code IDE is preferred.<br>
 1- Open the reactjs-frontend folder in VS code and a open a new terminal of VS Code.<br>
 2- Run the below commands one at a time to install all the libraries:
 ```
@@ -63,13 +63,13 @@ npm start
 Maybe your tomcat server is running at some other port than 8081 then you have to make the few changes in the urls in the frontend files present in /src/components folder.<br>
 Change the following files accordingly:
 <ul>
-  <li>AddBtn.js - Line 142 </li>
-  <li>AnalyticView.js - Line 192</li>
-  <li>Chart.js - Line 44</li>
-  <li>Datatable.js - Line 61</li>
-  <li>DeleteBtn.js - Line 117</li>
-  <li>EditBtn.js - Line 149</li>
-  <li>Predict.js - Line 154</li>
+  <li>AddBtn.jsx - Line 172 </li>
+  <li>AnalyticView.jsx - Line 194</li>
+  <li>Chart.jsx - Line 44</li>
+  <li>DataTable.jsx - Line 61</li>
+  <li>DeleteBtn.jsx - Line 117</li>
+  <li>EditBtn.jsx - Line 149</li>
+  <li>Predict.jsx - Line 154</li>
 </ul>
 
 ### Prediction Setup: <br>
