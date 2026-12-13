@@ -1,0 +1,50 @@
+# ---- OS ----
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---- Editors / IDEs ----
+.vscode/
+.idea/
+*.swp
+.claude/settings.local.json
+
+# ---- Secrets / local environment ----
+.env
+.env.local
+.env.*.local
+
+# ---- Logs ----
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ---- React frontend (reactjs-frontend) ----
+node_modules/
+reactjs-frontend/build/
+reactjs-frontend/dist/
+reactjs-frontend/coverage/
+
+# ---- Java servlet backend (java-servlet-backend) ----
+# Compiled output from Eclipse / Tomcat / the VS Code Java extension.
+# .classpath, .settings/ and WebContent/WEB-INF/lib/*.jar are tracked on purpose.
+# .project is already tracked (Eclipse needs it to import the backend), so this rule
+# alone does not hide local edits to it. To keep IDE rewrites out of commits, run:
+#   git update-index --skip-worktree java-servlet-backend/.project
+java-servlet-backend/.project
+java-servlet-backend/build/
+java-servlet-backend/bin/
+java-servlet-backend/target/
+*.class
+*.war
+.metadata/
+
+# ---- Python (flask-integration, prediction-model-ml) ----
+# model.sav and the .csv datasets are tracked on purpose.
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/

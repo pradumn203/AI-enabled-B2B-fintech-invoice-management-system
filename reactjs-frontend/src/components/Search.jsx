@@ -3,8 +3,8 @@ import Paper from '@material-ui/core/Paper';
 import InputBase from '@material-ui/core/InputBase';
 import IconButton from '@material-ui/core/IconButton';
 import SearchIcon from '@material-ui/icons/Search';
-require('es6-promise').polyfill();
-require('isomorphic-fetch');
+import 'es6-promise/auto';
+import 'isomorphic-fetch';
 
 const useStyles = makeStyles((theme) => ({
   root: {
